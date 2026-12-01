@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indy Food Truck Finder</title>
+  <link rel="stylesheet" href="practical.css">
+</head>
+<body>
+
+<header>
+  <h1>Indy Food Truck Finder</h1>
+  <p>Food Trucks In The Indianapolis Area</p>
+</header>
+
+<main>
+
+  <section class="search-section">
+
+    <label for="search">Search food trucks:</label>
+
+    <input
+      type="text"
+      id="search"
+      placeholder="Search"
+    >
+
+    <label for="sort">Sort by:</label>
+
+    <select id="sort">
+      <option value="alphabetical">Alphabetical (A-Z)</option>
+      <option value="rating" selected>Highest Rating</option>
+    </select>
+
+    <p id="result-count" aria-live="polite">
+      Showing 0 of 0 food trucks
+    </p>
+
+    <p id="favorite-count" aria-live="polite">
+      You have 0 favorited food trucks
+    </p>
+
+  </section>
+
+  <section id="food-truck-list" class="food-truck-list">
+    <!-- Food truck cards are added here using JavaScript -->
+  </section>
+
+  <p id="no-matches" hidden>
+    No matches found. Try another search!
+  </p>
+
+</main>
+
+<script src="practical.js"></script>
+
+</body>
+</html>
