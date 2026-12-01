@@ -1,0 +1,119 @@
+[
+  { "id": 1,
+    "name": "Circle City Tacos",
+    "emoji": "🌮",
+    "cuisine": "Mexican",
+    "neighborhood": "Fountain Square",
+    "price": 1,
+    "rating": 4.7,
+    "menu": ["Al Pastor Taco", "Elote", "Horchata"]
+  },
+
+  { "id": 2,
+    "name": "Hoosier Smash",
+    "emoji": "🍔",
+    "cuisine": "Burgers",
+    "neighborhood": "Mass Ave",
+    "price": 2,
+    "rating": 4.4,
+    "menu": ["Double Smash", "Pork Tenderloin", "Fries"]
+  },
+
+  { "id": 3,
+    "name": "Monon Dumpling Co.",
+    "emoji": "🥟",
+    "cuisine": "Asian",
+    "neighborhood": "Broad Ripple",
+    "price": 2,
+    "rating": 4.8,
+    "menu": ["Pork Dumplings", "Veggie Potstickers", "Scallion Pancake"]
+  },
+
+  { "id": 4,
+    "name": "Speedway Slice",
+    "emoji": "🍕",
+    "cuisine": "Pizza",
+    "neighborhood": "Speedway",
+    "price": 1,
+    "rating": 4.1,
+    "menu": ["Cheese Slice", "Pepperoni Slice", "Garlic Knots"]
+  },
+
+  { "id": 5,
+    "name": "Canal Walk Crêpes",
+    "emoji": "🥞",
+    "cuisine": "Dessert",
+    "neighborhood": "Downtown",
+    "price": 2,
+    "rating": 4.5,
+    "menu": ["Nutella Crêpe", "Strawberry Crêpe", "Lemon Sugar Crêpe"]
+  },
+
+  { "id": 6,
+    "name": "Fall Creek BBQ",
+    "emoji": "🍖",
+    "cuisine": "BBQ",
+    "neighborhood": "Fall Creek",
+    "price": 3,
+    "rating": 4.6,
+    "menu": ["Brisket Plate", "Pulled Pork", "Mac & Cheese"]
+  },
+
+  { "id": 7,
+    "name": "Irvington Gyro",
+    "emoji": "🥙",
+    "cuisine": "Mediterranean",
+    "neighborhood": "Irvington",
+    "price": 2,
+    "rating": 4.3,
+    "menu": ["Chicken Gyro", "Falafel Wrap", "Hummus Bowl"]
+  },
+
+  { "id": 8,
+    "name": "Pacers Pho",
+    "emoji": "🍜",
+    "cuisine": "Asian",
+    "neighborhood": "Downtown",
+    "price": 2,
+    "rating": 4.2,
+    "menu": ["Beef Pho", "Banh Mi", "Spring Rolls"]
+  },
+
+  { "id": 9,
+    "name": "Garfield Park Gelato",
+    "emoji": "🍨",
+    "cuisine": "Dessert",
+    "neighborhood": "Garfield Park",
+    "price": 1,
+    "rating": 4.9,
+    "menu": ["Pistachio Gelato", "Lemon Sorbet", "Affogato"] },
+  { "id": 10,
+    "name": "Eagle Creek Grill",
+    "emoji": "🌭",
+    "cuisine": "Burgers",
+    "neighborhood": "Eagle Creek",
+    "price": 1,
+    "rating": 3.9,
+    "menu": ["Chili Dog", "Bratwurst", "Onion Rings"]
+  },
+
+  { "id": 11,
+    "name": "Lockerbie Curry House",
+    "emoji": "🍛",
+    "cuisine": "Indian",
+    "neighborhood": "Lockerbie Square",
+    "price": 3,
+    "rating": 4.6,
+    "menu": ["Butter Chicken", "Chana Masala", "Garlic Naan"]
+  },
+
+  { "id": 12,
+    "name": "White River Wings",
+    "emoji": "🍗",
+    "cuisine": "BBQ",
+    "neighborhood": "West Indy",
+    "price": 2,
+    "rating": 4.0,
+    "menu": ["Buffalo Wings", "Lemon Pepper Wings", "Celery & Ranch"]
+  }
+]
